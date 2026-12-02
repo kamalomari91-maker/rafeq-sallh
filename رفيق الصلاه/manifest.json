@@ -1,0 +1,27 @@
+{
+  "name": "رفيق الصلاة - الأردن",
+  "short_name": "رفيق الصلاة",
+  "description": "مواقيت الصلاة في الأردن، متابعة الصلاة مع الأصدقاء، القرآن الكريم، القبلة، وتعليم الأطفال",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061e17",
+  "theme_color": "#0f3d2e",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2319/2319870.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2319/2319870.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
